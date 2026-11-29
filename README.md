@@ -1,5 +1,6 @@
 # agents-v2
-My work from an Intro to AI Agents Fundamentals course on [master.dev](https://master.dev/) which focused on creating a CLI general purpose agent from scratch using first principles.\
+My work from an Intro to AI Agents Fundamentals course on [master.dev](https://master.dev/) which focused on creating a CLI general purpose agent from scratch using first principles.
+
 Topics that were covered:
 - Open AI models
 - Tool calling
