@@ -13,9 +13,9 @@ agi
 
 Future changes:
 
-1 - Be able to change the LLM and model from one place in order to test performance of multiple LLMs and models without signficant code changes.
-2 - Create additional tools and evals
-3 - Improve LLM initial seeding to better solve problems that came up during the course.  For example: describing the contents of a repository and deleting files.
+1 - Be able to change the LLM and model from one place in order to test performance of multiple LLMs and models without signficant code changes\
+2 - Create additional tools and eval\
+3 - Improve LLM initial seeding to better solve problems that came up during the course.  For example: describing the contents of a repository and deleting files
 
 <p align="left">
   <img src="assets/agent.png" alt="Agent tools" />
@@ -25,6 +25,5 @@ Future changes:
   <img src="assets/approval.png" alt="Human in the loop approval" />
 </p>
 
-Course - https://master.dev/courses/ai-agents-v2/
-
+Course - https://master.dev/courses/ai-agents-v2/\
 Slides - https://publish.obsidian.md/agents-v2/course
