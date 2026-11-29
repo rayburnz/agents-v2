@@ -4,7 +4,7 @@ My work from an Intro to AI Agents Fundamentals course on https://master.dev/.  
 To use:
 
 Create a .env file with API keys from [platform.openai.com](https://platform.openai.com/) and [laminar.sh](https://laminar.sh/)\
-OPENAI_API_KEY = your key
+OPENAI_API_KEY = your key\
 LMNR_API_KEY= your key
 
 npm run build\
@@ -12,11 +12,11 @@ npm i -g\
 agi
 
 <p align="left">
-  <img src="assets/new-note.png" alt="CLI new note" />
+  <img src="assets/agent.png" alt="Agent tools" />
 </p>
 
 <p align="left">
-  <img src="assets/cli-app.png" alt="CLI website" />
+  <img src="assets/approval.png" alt="Human in the loop approval" />
 </p>
 
 Course - https://master.dev/courses/ai-agents-v2/
