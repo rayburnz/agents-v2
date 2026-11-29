@@ -1,5 +1,14 @@
 # agents-v2
-My work from an Intro to AI Agents Fundamentals course on https://master.dev/.  We create a CLI agent from scratch using Open AI and build using tool calling, agent loops, evals, human-in-the-loop approvals, monitor token usage, and manage the size of the context window.
+My work from an Intro to AI Agents Fundamentals course on https://master.dev/.  We create a CLI general purpose agent from scratch using first principles.\
+Topics that were covered:
+-Open AI models
+-Tool calling
+-Agent loops
+-Evals and prompt engineering
+-Tracing and observability
+-Guardrails such as human-in-the-loop approvals
+-Monitor token usage
+-Managing the size of the context window.
 
 To use:
 
@@ -25,5 +34,6 @@ Future changes:
   <img src="assets/approval.png" alt="Human in the loop approval" />
 </p>
 
-Course - https://master.dev/courses/ai-agents-v2/\
+Course - https://master.dev/courses/ai-agents-v2/
+
 Slides - https://publish.obsidian.md/agents-v2/course
