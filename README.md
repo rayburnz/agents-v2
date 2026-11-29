@@ -2,8 +2,11 @@
 My work from an Intro to AI Agents Fundamentals course on https://master.dev/.  We create a CLI agent from scratch using Open AI and build using tool calling, agent loops, evals, human-in-the-loop approvals, monitor token usage, and manage the size of the context window.
 
 To use:
+
 npm run build
+
 npm i -g
+
 agi
 
 <p align="left">
