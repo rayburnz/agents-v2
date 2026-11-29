@@ -3,10 +3,12 @@ My work from an Intro to AI Agents Fundamentals course on https://master.dev/.  
 
 To use:
 
-npm run build
+Create a .env file with API keys from [platform.openai.com](https://platform.openai.com/) and [laminar.sh](https://laminar.sh/)\
+OPENAI_API_KEY = your key
+LMNR_API_KEY= your key
 
-npm i -g
-
+npm run build\
+npm i -g\
 agi
 
 <p align="left">
