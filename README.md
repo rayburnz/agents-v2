@@ -1,19 +1,19 @@
-[![Frontend Masters](https://static.frontendmasters.com/assets/brand/logos/full.png)](https://frontendmasters.com)
-
-This is a companion repo for the [AI Agents Fundamentals, v2](https://frontendmasters.com/courses/ai-agents-v2/) course from [Frontend Masters](https://frontendmasters.com). 
-
-### Course Notes
-
-The course note can be found in this [Obsidian document](https://publish.obsidian.md/agents-v2/course).
-
-### Project Setup
-
-The `main` branch of this repo has a completed version for the agentic CLI application. The `done` branch is the exact application created throughout the course. The `lesson-XX` branches are code checkpoints if you get stuck. To get set up, clone the repo, checkout the `lesson-01` starting branch, and install the dependencies:
-
-```bash
-git clone https://github.com/Hendrixer/agents-v2.git
-cd angents-v2
-git checkout lesson-01
-npm i
-```
 # agents-v2
+My work from an Intro to AI Agents Fundamentals course on https://master.dev/.  We create a CLI agent from scratch using Open AI and build using tool calling, agent loops, evals, human-in-the-loop approvals, monitor token usage, and manage the size of the context window.
+
+To use:
+npm run build
+npm i -g
+agi
+
+<p align="left">
+  <img src="assets/new-note.png" alt="CLI new note" />
+</p>
+
+<p align="left">
+  <img src="assets/cli-app.png" alt="CLI website" />
+</p>
+
+Course - https://master.dev/courses/ai-agents-v2/
+
+Slides - https://publish.obsidian.md/agents-v2/course
